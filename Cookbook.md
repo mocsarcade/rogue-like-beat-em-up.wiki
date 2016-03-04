@@ -4,6 +4,8 @@ Welcome to the cookbook! When handful of "recipes" for coding your game.
 
 ## Importing and Exporting ##
 
+We use [Webpack](https://webpack.github.io) for compiling and bundling all of our code.
+
 ### How to import a script ###
 
 ```js
