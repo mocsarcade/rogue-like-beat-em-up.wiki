@@ -61,9 +61,11 @@ Got some errors? It happens.
 
 ![](https://media.giphy.com/media/5Zesu5VPNGJlm/giphy.gif)
 
-Make sure you're not using an old version of Node. Some package managers are distributing outdated versions of Node. You can install [nvm](https://github.com/creationix/nvm) to update Node really easily.
+Check that you're not using an outdated version of Node. Some package managers are distributing outdated versions of Node. You can see what version of node you have by running `node --version`. We support anything greater than or equal to v0.12. If you are running an outdated version, you can install [nvm](https://github.com/creationix/nvm) to handle version-switching.
 
-If none of that helps, leave a comment on this gist.
+Delete your `node_modules` directory, and run `npm install` again.
+
+If none of that helps, [leave a comment on this gist](https://gist.github.com/ehgoodenough/29a2421b9e29e98dfc2d) and I'll fix it as fast as I can.
 
 ## 3. Code ##
 
@@ -119,7 +121,6 @@ That's right! With a bit of React, we can programmatically generate HTML! It sho
 ![](http://i.imgur.com/WwMGGHM.png)
 
 #### ####
-
 
 #### ####
 #### ####
