@@ -11,3 +11,7 @@ All rendering is done declaratively through React. Most gameplay entities can be
 ### Op ###
 
 The adventurer, when moved by the player, iterates through entities and, if they have an `op` method, executes their `op`. At the moment, this is done in no particular order.
+
+### Playgrounds ###
+
+If there is one thing we learned from Nothingness, it's that trying to test your stuff while the game is completely randomized is hellish. Always allow the users to set the randomness so they have a "playground" to play in.
