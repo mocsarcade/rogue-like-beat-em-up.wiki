@@ -160,20 +160,24 @@ var mount = (
 
 Do you see a little untextured square in the corner? That's an entity! And just like the `AspectRatioFrame`, we can pass parameters to `Entity`.
 
+![](http://i.imgur.com/PAtWOEV.png)
+
 ```javascript
-var entity = {
+var adventurer = {
     position: {x: 2, y: 2},
     color: "#C00",
 }
 
 var mount = (
     <AspectRatioFrame width={320} height={180}>
-        <Entity data={entity}/>
+        <Entity data={dungeon}/>
     </AspectRatioFrame>
 )
 ```
 
 We can position the entity along our grid using the `position` attribute, and color the entity using the `color` attribute. A full list of all the attributes that the `Entity` component supports are detailed in the documentation.
+
+![](http://i.imgur.com/qisxEHc.png)
 
 #### Class ####
 
@@ -184,20 +188,20 @@ So my favorite part of React is how we can declaratively establish how we want t
 Buuuuut as it stands right now, the HTML we're generating is static; we can't update it. We need to convert HTML to a dynamic component, like this:
 
 ```javascript
-var Mount = class extends React.Component {
-    render() {
+var Mount = React.createClass({
+    render: function() {
         return (
             <AspectRatioFrame width={320} height={180}>
                 <Entity data={entity}/>
             </AspectRatioFrame>
         )
     }
-}
+})
 
 var render = ReactDOM.render(<Mount/>, document.getElementById("mount"))
 ```
 
-Is that an ECMA6 class declaration? It is! It might look a bit weird in javascript, but it's super useful. And now that it's dynamic react, and not static react, we can use it as a component, like we did with `AspectRatioFrame` and `Entity`. Which is important for our game loop.
+And now that it's dynamic react, and not static react, we can use it as a component, like we did with `AspectRatioFrame` and `Entity`. Which is important for our game loop.
 
 #### Game Loop ####
 
@@ -211,16 +215,89 @@ And then make a loop.
 
 ```javascript
 var loop = new Afloop(function() {
-    entity.position.x += 0.1
+    adventurer.position.x += 0.1
     render.forceUpdate()
 })
 ```
 
-#### ####
+![](http://i.imgur.com/1Z2Yq2M.gif)
+
+#### Input ####
+
+Up at the top, import Keyb.
+
+```javascript
+var Keyb = require("keyb")
+```
+
+And use it in the loop.
+
+```javascript
+var loop = Afloop(function() {
+    if(Keyb.isJustDown("<up>")) {
+        adventurer.position.y -= 1
+    } if(Keyb.isJustDown("<down>")) {
+        adventurer.position.y += 1
+    } if(Keyb.isJustDown("<left>")) {
+        adventurer.position.x -= 1
+    } if(Keyb.isJustDown("<right>")) {
+        adventurer.position.x += 1
+    }
+    render.forceUpdate()
+})
+```
+
+![](http://i.imgur.com/fb1dPHv.gifv)
+
+#### A better adventurer ####
+
+We don't want a boring square forever. Let's import an image!
+
+```javascript
+var image = require("./images/shapes/entities/0.png")
+console.log(image)
+```
+
+Which will log something like this:
+
+```
+data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAYAQMAAADJbu9PAAAABlBMV…DUP2Eo/sNQfI+h+AlIpPwDg9oHBp4fDDw1DBwKDBIGyDoBN70Pb2m0Lv0AAAAASUVORK5CYII=
+```
+
+This is a Data URI, a base-64 encoded version of our image! We can pass this to entity to give it an image.
+
+```javascript
+var adventurer = {
+    position: {x: 2, y: 2},
+    shape: require("./images/shapes/entities/0.png"),
+    color: "#C00",
+}
+```
+
+![](http://i.imgur.com/nWw25R0.png)
+
+The graphics were put together at the [Oryx Design Lab](http://oryxdesignlab.com/ultimate), and we use them as a mask.
+
+But we're not done yet, we can also add a transition property
+
+```javascript
+var adventurer = {
+    position: {x: 2, y: 2},
+    shape: require("./images/shapes/entities/0.png"),
+    transition: {duration: 0.2},
+    color: "#C00",
+}
+```
+
+And now, whenever the entity is moved, they take 0.2 seconds to transition between their positions.
+
+![](http://i.imgur.com/Z8CTJWb.gif)
 
 #### ####
 
-#### ####
+
+
+-----
 
 ![](http://i.giphy.com/nNrkgR4Z7RHDW.gif)
 
