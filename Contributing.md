@@ -26,7 +26,7 @@ We have a [Styleguide](Styleguide), but it isn't anything too complicated. When 
 
 ### Share It ###
 
-Push your code to Github-Pages.
+Push your code to Github-Pages. Check out "./share.sh" to see what it'll take. Try to name your share after the pull request number.
 
 ### Get Code Reviewed ###
 
