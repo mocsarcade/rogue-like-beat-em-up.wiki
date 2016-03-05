@@ -1,5 +1,7 @@
 # Architecture #
 
+This is very much a work-in-progress. Help expand it! :D
+
 ### Game State ###
 
 `window.game` should, for any moment in the game, reflect the state of the game at that moment. We render this state by passing it through React.
