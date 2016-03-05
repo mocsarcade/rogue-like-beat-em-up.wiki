@@ -1,4 +1,4 @@
-# Quickstart #
+# Getting Started #
 
 1. Acquaint you with the technologies we use.
 2. Introduce you to the architecture we employ.
