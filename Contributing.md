@@ -2,16 +2,15 @@
 
 ### Fork It ###
 
-Before you can begin contributing, you need to fork of this repository. Be sure to push your code to your "origin" repository, but also pull your code from this "upstream" repository.
+Before you can begin contributing, you need to fork of this repository.
+
+Read more at: [Forking](https://guides.github.com/activities/forking)
 
 ### Build It ###
 
-![](http://i.imgur.com/qUEuani.png)
+Run `npm install` and `node build server` to build the game from source.
 
-Just `node build` or `node build server` to compile the game from source.
-
-- 234
-- 234
+Read more at: [[Building]]
 
 ### Code It ###
 
@@ -19,7 +18,7 @@ Our stack is built on Javascript, using React. We support the latest specs for E
 
 ### Test It ###
 
-We run our tests in the browser.
+We run our tests in the browser. We use [Expect](https://github.com/Automattic/expect.js)
 
 ### Lint It ###
 
