@@ -247,7 +247,7 @@ var loop = Afloop(function() {
 })
 ```
 
-![](http://i.imgur.com/fb1dPHv.gifv)
+![](http://i.imgur.com/fb1dPHv.gif)
 
 #### A better adventurer ####
 
@@ -274,9 +274,8 @@ var adventurer = {
 }
 ```
 
-![](http://i.imgur.com/nWw25R0.png)
-
 The graphics were put together at the [Oryx Design Lab](http://oryxdesignlab.com/ultimate), and we use them as a mask.
+![](http://i.imgur.com/nWw25R0.png)
 
 But we're not done yet, we can also add a transition property
 
@@ -293,21 +292,7 @@ And now, whenever the entity is moved, they take 0.2 seconds to transition betwe
 
 ![](http://i.imgur.com/Z8CTJWb.gif)
 
-#### ####
-
-
-
------
-
-![](http://i.giphy.com/nNrkgR4Z7RHDW.gif)
-
-## 4. ##
-
-## 5. ##
-
-## 6. ##
-
-## 7. Celebrate ##
+## X. Celebrate ##
 
 Aaaaand you're done! Good work!
 
