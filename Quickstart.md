@@ -16,21 +16,21 @@ Atom? Chrome?
 
 ## 1. Fork, Clone, Branch ##
 
-### Get on Github ###
+#### Get on Github ####
 
 Get an account. It's easy and free.
 
-### Fork ###
+#### Fork ####
 
 After forking this repository, you'll have your own copy of the code at https://github.com/yourusername/enchiridion.
 
 ![How to fork a repository](http://i.imgur.com/jjk64oi.png?1)
 
-### Get Git ###
+#### Get Git ####
 
 Get [git](https://git-scm.com).
 
-### Clone ###
+#### Clone ####
 
     $ git clone https://github.com/yourusername/enchiridion
 
@@ -38,7 +38,7 @@ Remember to clone from your fork, using your username!
 
 ![](http://bit.ly/1Q2G1fS)
 
-### Branch ###
+#### Branch ####
 
     $ get checkout quickstart
 
@@ -65,13 +65,73 @@ Make sure you're not using an old version of Node. Some package managers are dis
 
 If none of that helps, leave a comment on this gist.
 
-## 3 ##
+## 3. Code ##
 
-## 4 ##
+#### Hello World! ####
 
-## 5 ##
+Open up `index.js`. Type:
 
-## 6 ##
+```javascript
+console.log("Hello World")
+```
+
+HOLY SHIT it logged it!
+
+![](http://i.imgur.com/3cQ4OEp.gif)
+
+Note that, while the build server is running, any changes you make to any of the files are reflected immediately on the page via reloading the page. So it's nice to do a half-and-half environment flow, so you can see both the page and your editor.
+
+#### DOM for DOMmies (ha ha) ####
+
+Okay, let's get some React up in here! But first we need to install it.
+
+```bash
+$ npm install --save-dev react
+$ npm install --save-dev react-dom
+```
+
+And then import it into our script.
+
+```javascript
+var React = require("react")
+var ReactDOM = require("react-dom")
+```
+
+And now we can use it!
+
+```javascript
+var html = (
+    <div>
+        <h1>Hello World!</h1>
+        <h3>How are you today?</h3>
+    </div>
+)
+
+ReactDOM.render(html, document.getElementById("mount"))
+```
+
+What?! HTML in Javascript??
+
+![](http://i.giphy.com/pXPOApWXuJaMw.gif)
+
+That's right! With a bit of React, we can programmatically generate HTML! It should something like this:
+
+![](http://i.imgur.com/WwMGGHM.png)
+
+#### ####
+
+
+#### ####
+#### ####
+#### ####
+
+![](http://i.giphy.com/nNrkgR4Z7RHDW.gif)
+
+## 4. ##
+
+## 5. ##
+
+## 6. ##
 
 ## 7. Celebrate ##
 
