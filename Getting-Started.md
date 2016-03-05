@@ -102,14 +102,14 @@ var ReactDOM = require("react-dom")
 And now we can use it!
 
 ```javascript
-var html = (
+var mount = (
     <div>
         <h1>Hello World!</h1>
         <h3>How are you today?</h3>
     </div>
 )
 
-ReactDOM.render(html, document.getElementById("mount"))
+ReactDOM.render(mount, document.getElementById("mount"))
 ```
 
 What?! HTML in Javascript??
@@ -120,10 +120,106 @@ That's right! With a bit of React, we can programmatically generate HTML! It sho
 
 ![](http://i.imgur.com/WwMGGHM.png)
 
+#### Using Components ####
+
+The coolest part of React, though, is that we can define our own custom components, which are composed of other bits of HTML, CSS and JS, which we can reuse throughout our code. Included in the `getting-started` branch is some code like that, which lives in the `./scripts/render` directory.
+
+```javascript
+var AspectRatioFrame = require("./scripts/render/AspectRatioFrame.js")
+
+var mount = (
+    <AspectRatioFrame width={320} height={180}>
+        <h1>Hello World!</h1>
+        <h3>How are you today?</h3>
+    </AspectRatioFrame>
+)
+```
+
+Which should look something like this:
+
+![](http://i.imgur.com/G4H4Qoi.png)
+
+The `AspectRatioFrame` component, when given a width and height, will resize itself (and all of the content inside of it) to fit the screen, while maintaining those dimensions. Handy, huh?
+
+![](http://i.imgur.com/6nZ6uPf.gif)
+
+#### Entity ####
+
+Also provided is the `Entity` component, which we'll be using for just about everything.
+
+```javascript
+var Entity = require("./scripts/render/Entity.js")
+var AspectRatioFrame = require("./scripts/render/AspectRatioFrame.js")
+
+var mount = (
+    <AspectRatioFrame width={320} height={180}>
+        <Entity/>
+    </AspectRatioFrame>
+)
+```
+
+Do you see a little untextured square in the corner? That's an entity! And just like the `AspectRatioFrame`, we can pass parameters to `Entity`.
+
+```javascript
+var entity = {
+    position: {x: 2, y: 2},
+    color: "#C00",
+}
+
+var mount = (
+    <AspectRatioFrame width={320} height={180}>
+        <Entity data={entity}/>
+    </AspectRatioFrame>
+)
+```
+
+We can position the entity along our grid using the `position` attribute, and color the entity using the `color` attribute. A full list of all the attributes that the `Entity` component supports are detailed in the documentation.
+
+#### Class ####
+
+So my favorite part of React is how we can declaratively establish how we want to render the game using our HTML. And from then on, we can just manipulate the state of the game using JS, and it'll automatically update the HTML!
+
+![](http://i.imgur.com/iZcUNxH.gif)
+
+Buuuuut as it stands right now, the HTML we're generating is static; we can't update it. We need to convert HTML to a dynamic component, like this:
+
+```javascript
+var Mount = class extends React.Component {
+    render() {
+        return (
+            <AspectRatioFrame width={320} height={180}>
+                <Entity data={entity}/>
+            </AspectRatioFrame>
+        )
+    }
+}
+
+var render = ReactDOM.render(<Mount/>, document.getElementById("mount"))
+```
+
+Is that an ECMA6 class declaration? It is! It might look a bit weird in javascript, but it's super useful. And now that it's dynamic react, and not static react, we can use it as a component, like we did with `AspectRatioFrame` and `Entity`. Which is important for our game loop.
+
+#### Game Loop ####
+
+So up at the top of the page, import Afloop.
+
+```javascript
+var Afloop = require("afloop")
+```
+
+And then make a loop.
+
+```javascript
+var loop = new Afloop(function() {
+    entity.position.x += 0.1
+    render.forceUpdate()
+})
+```
+
 #### ####
 
 #### ####
-#### ####
+
 #### ####
 
 ![](http://i.giphy.com/nNrkgR4Z7RHDW.gif)
