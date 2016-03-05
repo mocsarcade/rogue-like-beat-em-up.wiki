@@ -2,12 +2,16 @@
 
 ### Fork It ###
 
-Before you can begin contributing, you need to fork of this repository.
-Also, be sure to sync your fork often.
+Before you can begin contributing, you need to fork of this repository. Be sure to push your code to your "origin" repository, but also pull your code from this "upstream" repository.
 
 ### Build It ###
 
-Using our build system!
+![](http://i.imgur.com/qUEuani.png)
+
+Just `node build` or `node build server` to compile the game from source.
+
+- 234
+- 234
 
 ### Code It ###
 
@@ -20,10 +24,6 @@ We run our tests in the browser.
 ### Lint It ###
 
 We have a [Styleguide](Styleguide), but it isn't anything too complicated. When building, your code is linted.
-
-### Document It ###
-
-Here on the wiki!
 
 ### Share It ###
 
