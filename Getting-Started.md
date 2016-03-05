@@ -1,12 +1,10 @@
 # Getting Started #
 
-1. Acquaint you with the technologies we use.
-2. Introduce you to the architecture we employ.
-3. Have fun. :]
+The goal of this guide is to get you started, introducing you to the technologies we use to build this game, and getting an adventurer moving around on the screen (the classic hello world of roguelikes)
 
 ![](http://i.giphy.com/fQZX2aoRC1Tqw.gif)
 
-## 0. Install? ##
+## 0. Install ##
 
 Node
 
@@ -291,6 +289,60 @@ var adventurer = {
 And now, whenever the entity is moved, they take 0.2 seconds to transition between their positions.
 
 ![](http://i.imgur.com/Z8CTJWb.gif)
+
+#### Object Oriented ####
+
+So, like, ECMA6 came out, and I was all like:
+
+![](https://media.giphy.com/media/nNrkgR4Z7RHDW/giphy.gif)
+
+Because now we can use proper javascript classes. Like so:
+
+```javascript
+class Adventurer {
+    constructor() {
+        this.position = {x: 2, y: 2}
+        this.shape = require("./images/shapes/entities/0.png")
+        this.transition = {duration: 0.2}
+        this.color = "#C00"
+    }
+}
+
+var adventurer = new Adventurer()
+```
+
+This refactor affords us a lot, because now we can instantiate multiple instances of a given class (like monsters), employ encapsulation to handle data, and extend classes via inheritance.
+
+We can also refactor our updating function as a method of our class.
+
+```js
+class Adventurer {
+    constructor() {
+        this.position = {x: 2, y: 2}
+        this.shape = require("./images/shapes/entities/0.png")
+        this.transition = {duration: 0.2}
+        this.color = "#C00"
+    }
+    update() {
+        if(Keyb.isJustDown("<up>")) {
+            this.position.y -= 1
+        } if(Keyb.isJustDown("<down>")) {
+            this.position.y += 1
+        } if(Keyb.isJustDown("<left>")) {
+            this.position.x -= 1
+        } if(Keyb.isJustDown("<right>")) {
+            this.position.x += 1
+        }
+    }
+}
+```
+
+```js
+var loop = Afloop(function() {
+    adventurer.update()
+    render.forceUpdate()
+})
+```
 
 ## X. Celebrate ##
 
