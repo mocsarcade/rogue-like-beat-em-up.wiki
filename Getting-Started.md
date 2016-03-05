@@ -350,4 +350,4 @@ Aaaaand you're done! Good work!
 
 ![](https://media.giphy.com/media/6heBQSjt2IoA8/giphy.gif)
 
-What's next? Check out our contributing guide, and our open issues.
+What's next? Time to start [[Contributing]]!
