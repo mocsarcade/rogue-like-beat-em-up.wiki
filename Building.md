@@ -22,9 +22,11 @@ Will build from source for a specific stage, like `--development` or `--producti
 
 ## Implementation ##
 
+- Babel: https://babeljs.io
 - Webpack: https://webpack.github.io
 - BrowserSync: https://www.browsersync.io
 - Electron: http://electron.atom.io
+- ESLint: http://eslint.org
 
 ## Contributing ##
 
