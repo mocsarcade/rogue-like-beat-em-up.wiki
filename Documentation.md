@@ -16,14 +16,17 @@ Where `entity` is an object of properties for rendering the entity, listed below
 - Defaults to: `position: {x: 0, y: 0}`
 
 ```jsx
-<Entity data={{position: {y: 1}}}/>
-```
-
-
-```jsx
 <Entity data={{position: {x: 1}}}/>
 ```
 
+![](http://i.imgur.com/OiI65RJ.png)
+
+```jsx
+var entity = {position: {y: 1}}
+<Entity data={entity}/>
+```
+
+![](http://i.imgur.com/DQNtb3K.png)
 
 ```jsx
 <Entity data={{position: {x: 1, y: 1}}}/>
@@ -37,6 +40,19 @@ Where `entity` is an object of properties for rendering the entity, listed below
 - Defaults to: `width: 1` and `height: 1`
 
 ```jsx
+<Entity data={{width: 2}}/>
+```
+
+![](http://i.imgur.com/u70FPqa.png)
+
+
+```jsx
+<Entity data={{height: 2}}/>
+```
+
+![](http://i.imgur.com/75IHSDe.png)
+
+```jsx
 <Entity data={{width: 2, height: 2}}/>
 ```
 
@@ -44,16 +60,48 @@ Where `entity` is an object of properties for rendering the entity, listed below
 
 #### `entity.anchor` ####
 
-- Renders to: `margin-top` and `margin-left`
+- Renders to: `margin-top`, `margin-left`
 - Defaults to: `anchor: {x: 0, y: 0}`
 
 ```jsx
-<Entity data={{position: {y: 1}, anchor: {y: 0.5}, height: 3}}/>
+<Entity data={{
+    width: 2, height: 2,
+    position: {x: 1, y: 1},
+    anchor: {x: 0, y: 0},
+}}/>
 ```
 
+![](http://i.imgur.com/W8KphyN.png)
+
 ```jsx
-<Entity data={{position: {x: 1}, anchor: {x: 0.5}, width: 3}}/>
+<Entity data={{
+    width: 2, height: 2,
+    position: {x: 1, y: 1},
+    anchor: {x: 1, y: 1}, // !!
+}}/>
 ```
+
+![](http://i.imgur.com/IVgJYzt.png)
+
+```jsx
+<Entity data={{
+    position: {y: 1},
+    anchor: {y: 0},
+    height: 3,
+}}/>
+```
+
+![](http://i.imgur.com/YCHDVoK.png)
+
+```jsx
+<Entity data={{
+    position: {y: 1},
+    anchor: {y: 0.5}, // !!
+    height: 3,
+}}/>
+```
+
+![](http://i.imgur.com/PofsYpE.png)
 
 #### `entity.color` ####
 
