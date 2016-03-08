@@ -29,7 +29,7 @@ Where `entity` is an object of properties for rendering the entity, listed below
 <Entity data={{position: {x: 1, y: 1}}}/>
 ```
 
-![](http://i.imgur.com/CcpZIfT.png)
+![](http://i.imgur.com/htKoCSF.png)
 
 #### `entity.width` and `entity.height` ####
 
@@ -40,7 +40,7 @@ Where `entity` is an object of properties for rendering the entity, listed below
 <Entity data={{width: 2, height: 2}}/>
 ```
 
-![](http://i.imgur.com/CcpZIfT.png)
+![](http://i.imgur.com/kDvB1jK.png)
 
 #### `entity.anchor` ####
 
