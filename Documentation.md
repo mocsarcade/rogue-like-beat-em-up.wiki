@@ -1,6 +1,6 @@
 # Documentation #
 
-### ![The Entity Component](https://github.com/ehgoodenough/enchiridion/blob/master/source/scripts/render/Entity.js) ###
+### [The Entity Component](https://github.com/ehgoodenough/enchiridion/blob/master/source/scripts/render/Entity.js) ###
 
 ```jsx
 <Entity data={entity}/>
