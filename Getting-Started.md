@@ -1,6 +1,6 @@
 # Getting Started #
 
-The goal of this guide is to get you started, introducing you to the technologies we use to build this game, and getting an adventurer moving around on the screen (the classic hello world of roguelikes)
+Just getting started? Awesome! This guide will walk you through everything you need to do to get started.
 
 ![](http://i.giphy.com/fQZX2aoRC1Tqw.gif)
 
