@@ -6,27 +6,49 @@ The goal of this guide is to get you started, introducing you to the technologie
 
 ## 0. Install ##
 
-Node
+## Installing the Tools ##
 
-Git
+#### NodeJS ####
 
-Atom? Chrome?
+Node is a native javascript interpreter, so you write javascript for not only the browser but also the terminal. You can install it from the binaries provided at [www.nodejs.org](http://nodejs.org). You can also install it via homebrew or aptitude, but be warned this will install it as ``nodejs`` and not ``node``.
+
+To test that you've installed everything correctly, try to access it from the terminal.
+
+    $ node --version
+    5.x.x
+    $ npm --version
+    3.x.x
+
+If they print out their versions, then you've successfully installed them. But if you get any errors, your ``node`` or ``npm`` might not be in your ``PATH``.
+
+#### Git ####
+
+Git is a version control system. We use it to handle saving and sharing your code. It integrates with Github, so you can push you code here. You can install it via [www.git-scm.com](https://git-scm.com).
+
+To test that you've installed everything correctly, try to access it from the terminal.
+
+    $ git --version
+    2.x.x
+
+#### Chrome ####
+
+Chrome is an awesome browser. And although our game will be playable on all the browsers, we particularly support Chrome, since we're bundling the game with the chromium executable. You can install it via [www.google.com/chrome](https://www.google.com/chrome).
+
+#### Atom? ####
+
+Atom is an awesome editor. If you don't have a plain-text editor yet, now is a good time to install one! You can use whatever you want, but I recommend Atom. But again, you can use whatever you're most comfortable with.
 
 ## 1. Fork, Clone, Branch ##
 
 #### Get on Github ####
 
-Get an account. It's easy and free.
+We host all our code in repositories here on Github, so you'll need an account if you want to contribute your own code. You can signup for a [free account](https://github.com/join), and if you're a student, you can use the [Student Developer Package](https://education.github.com/pack) to upgrade to an academic account!
 
 #### Fork ####
 
 After forking this repository, you'll have your own copy of the code at https://github.com/yourusername/enchiridion.
 
 ![How to fork a repository](http://i.imgur.com/jjk64oi.png?1)
-
-#### Get Git ####
-
-Get [git](https://git-scm.com).
 
 #### Clone ####
 
@@ -38,9 +60,9 @@ Remember to clone from your fork, using your username!
 
 #### Branch ####
 
-    $ get checkout quickstart
+    $ get checkout getting-started
 
-This is a branch prepared for this quickstart guide.
+This is a branch prepared for this guide.
 
 ## 2. Build ##
 
