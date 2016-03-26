@@ -1,10 +1,10 @@
 # Getting Started #
 
-Just getting started? This guide will ramp you up.
+Just getting started? *Let's do this!!*
 
 ![](http://i.giphy.com/fQZX2aoRC1Tqw.gif)
 
-## Step 1: Get Ready ##
+## STEP 1: GET READY ##
 
 #### NodeJS ####
 
@@ -36,19 +36,21 @@ Chrome is an awesome browser. And although our game will be playable on all the 
 
 Atom is an awesome editor. If you don't have a plain-text editor yet, now is a good time to install one! You can use whatever you want, but I recommend Atom. But again, you can use whatever you're most comfortable with.
 
-## 1. Fork, Clone, Branch ##
+## STEP 2: GET CODE ##
 
 #### Get on Github ####
 
-We host all our code in repositories here on Github, so you'll need an account if you want to contribute your own code. You can signup for a [free account](https://github.com/join), and if you're a student, you can use the [Student Developer Package](https://education.github.com/pack) to upgrade to an academic account!
+You need an account. [You can signup for free](https://github.com/join). If you're a student, you can get upgrade to an academic account through the [Student Developer Package](https://education.github.com/pack).
 
-#### Fork ####
+#### Fork it ####
 
 After forking this repository, you'll have your own copy of the code at https://github.com/yourusername/enchiridion.
 
 ![How to fork a repository](http://i.imgur.com/jjk64oi.png?1)
 
-#### Clone ####
+#### Clone it ####
+
+On your computer, clone your repository.
 
     $ git clone https://github.com/yourusername/enchiridion
 
@@ -56,13 +58,13 @@ Remember to clone from your fork, using your username!
 
 ![](http://bit.ly/1Q2G1fS)
 
-#### Branch ####
+#### Branch it ####
 
     $ get checkout getting-started
 
 This is a branch prepared for this guide.
 
-## 2. Build ##
+## STEP 3: BUILD CODE ##
 
 #### Get node ####
 
@@ -85,7 +87,7 @@ Delete your `node_modules` directory, and run `npm install` again.
 
 If none of that helps, [leave a comment on this gist](https://gist.github.com/ehgoodenough/29a2421b9e29e98dfc2d) and I'll fix it as fast as I can.
 
-## 3. Code ##
+## STEP 4: WRITE CODE ##
 
 #### Hello World! ####
 
@@ -188,7 +190,7 @@ var adventurer = {
 
 var mount = (
     <AspectRatioFrame width={320} height={180}>
-        <Entity data={dungeon}/>
+        <Entity data={adventurer}/>
     </AspectRatioFrame>
 )
 ```
@@ -210,7 +212,7 @@ var Mount = React.createClass({
     render: function() {
         return (
             <AspectRatioFrame width={320} height={180}>
-                <Entity data={entity}/>
+                <Entity data={adventurer}/>
             </AspectRatioFrame>
         )
     }
@@ -364,7 +366,7 @@ var loop = Afloop(function() {
 })
 ```
 
-## X. Celebrate ##
+## STEP ?: CELEBRATE ##
 
 Aaaaand you're done! Good work!
 
