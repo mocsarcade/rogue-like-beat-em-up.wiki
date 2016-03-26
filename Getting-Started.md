@@ -1,12 +1,10 @@
 # Getting Started #
 
-Just getting started? Awesome! This guide will walk you through everything you need to do to get started.
+Just getting started? This guide will ramp you up.
 
 ![](http://i.giphy.com/fQZX2aoRC1Tqw.gif)
 
-## 0. Install ##
-
-## Installing the Tools ##
+## Step 1: Get Ready ##
 
 #### NodeJS ####
 
