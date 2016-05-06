@@ -3,6 +3,7 @@
 - Did they include tests for their code?
 - Did they include a screenshot or GIF of their functionality?
 - Did they include a playable build of the game?
+- Does it pass all of the tests?
 - Did they include documentation around their code, if needed?
 
 
