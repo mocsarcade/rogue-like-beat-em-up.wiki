@@ -66,3 +66,5 @@ Most file names should match the name of what is being exported.
     
     // bad
     var Squid = require("./Octopus.js")
+
+#### File Structure ####
