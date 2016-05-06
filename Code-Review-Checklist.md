@@ -16,3 +16,6 @@
 - If you're the first person to review, recommend a second person to review.
 - If you're the second person to review, hit the merge button.
 - If the code cannot be merged, ask the requester to update their code with the master branch so it can be merged without conflicts.
+
+https://github.com/mocsarcade/enchiridion/wiki/Code-Review-Checklist
+chrome-extension://oemmndcbldboiebfnladdacbdfmadadm/https://www.liberty.edu/media/1414/%5B6401%5Dcode_review_checklist.pdf
